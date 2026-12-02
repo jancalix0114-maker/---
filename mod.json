@@ -1,0 +1,56 @@
+{
+	"geode": "v4.6.1",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "kurapika.auto-deco",
+	"name": "Auto Deco",
+	"version": "v1.0.0",
+	"developer": "Kurapika",
+	"description": "Automatically decorate selected block structures with Limbo or Exasperation styles.",
+	"tags": ["editor", "utility", "enhancement"],
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"density": {
+			"name": "Density",
+			"description": "How dense the decorations should be (0-100).",
+			"type": "int",
+			"default": 45,
+			"min": 0,
+			"max": 100
+		},
+		"color-main": {
+			"name": "Main Color Channel",
+			"description": "Color channel used for background panels and main fills.",
+			"type": "int",
+			"default": 1,
+			"min": 1,
+			"max": 999
+		},
+		"color-accent": {
+			"name": "Accent Color Channel",
+			"description": "Color channel used for outlines, trims, and details.",
+			"type": "int",
+			"default": 2,
+			"min": 1,
+			"max": 999
+		},
+		"palette-limbo": {
+			"name": "Limbo Palette",
+			"description": "Comma-separated object IDs used for Limbo style. Leave empty to use the structure's own blocks.",
+			"type": "string",
+			"default": ""
+		},
+		"palette-exasp": {
+			"name": "Exasperation Palette",
+			"description": "Comma-separated object IDs used for Exasperation style. Leave empty to use the structure's own blocks.",
+			"type": "string",
+			"default": ""
+		}
+	}
+}
